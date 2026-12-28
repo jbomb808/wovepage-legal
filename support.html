@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wovepage — Support</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --card: #ffffff;
+      --ink: #191816;
+      --muted: #5a564f;
+      --accent: #d94f30;
+      --border: #e4dfd5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141311;
+        --card: #1d1b18;
+        --ink: #f4f1ea;
+        --muted: #b0a99d;
+        --accent: #e86243;
+        --border: #2e2b26;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 40px 36px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    h1 { margin: 0 0 8px; font-size: 30px; line-height: 1.2; }
+    .meta { color: var(--muted); font-size: 14px; margin: 0 0 28px; }
+    h2 {
+      font-size: 18px;
+      margin: 28px 0 8px;
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+    }
+    p { color: var(--muted); font-size: 15px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="badge">Wovepage · Archival PDF Studio</div>
+    <h1>Support &amp; Frequently Asked Questions</h1>
+    <p class="meta">Wovepage for macOS, iPadOS &amp; iOS</p>
+
+    <h2>Contact Support</h2>
+    <p>For assistance, bug reports, feature requests, or privacy inquiries, email <a href="mailto:sheon@me.com">sheon@me.com</a>.</p>
+
+    <h2>How do I restore my $4.99 Permanent License on another device?</h2>
+    <p>Open Wovepage on your Mac, iPad, or iPhone signed into the same Apple ID (or a Family Sharing member's Apple ID), click the license badge in the top toolbar, and tap <strong>Restore Purchase</strong>. Your one-time purchase unlocks Wovepage permanently across all your Apple devices.</p>
+
+    <h2>Are my PDF documents uploaded to the cloud?</h2>
+    <p>No. Wovepage processes 100% of your PDFs, text edits, signatures, Apple Vision OCR, spelling &amp; grammar checks, permanent redactions, and AES-256 encryption locally on your Apple device.</p>
+
+    <h2>How do refunds work?</h2>
+    <p>All purchases are processed by Apple. You can request a refund directly through Apple at <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</p>
+
+    <footer>
+      <span>&copy; 2026 Wovepage. All rights reserved.</span>
+      <span><a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms &amp; EULA</a></span>
+    </footer>
+  </main>
+</body>
+</html>
