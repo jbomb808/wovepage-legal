@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wovepage — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --card: #ffffff;
+      --ink: #191816;
+      --muted: #5a564f;
+      --accent: #d94f30;
+      --border: #e4dfd5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141311;
+        --card: #1d1b18;
+        --ink: #f4f1ea;
+        --muted: #b0a99d;
+        --accent: #e86243;
+        --border: #2e2b26;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 40px 36px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    h1 { margin: 0 0 8px; font-size: 30px; line-height: 1.2; }
+    .meta { color: var(--muted); font-size: 14px; margin: 0 0 28px; }
+    h2 {
+      font-size: 18px;
+      margin: 28px 0 8px;
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+    }
+    p, li { color: var(--muted); font-size: 15px; }
+    ul { padding-left: 20px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .summary-box {
+      background: rgba(217, 79, 48, 0.08);
+      border: 1px solid rgba(217, 79, 48, 0.25);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 24px;
+    }
+    .summary-box strong { color: var(--ink); }
+    footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="badge">Wovepage · Archival PDF Studio</div>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective Date: December 28, 2026 · Applies to Wovepage for macOS, iPadOS, and iOS</p>
+
+    <div class="summary-box">
+      <strong>Short version:</strong> Wovepage collects <strong>zero</strong> personal data. All PDF creation, editing, spelling &amp; grammar checking, Apple Vision OCR, redaction, signing, and AES-256 encryption happen 100% locally on your Apple device. Your documents never leave your device.
+    </div>
+
+    <h2>1. 100% On-Device Processing (Zero Cloud Uploads)</h2>
+    <p>Wovepage is designed from the ground up as a local, offline-first PDF editor and maker. Every document you open, create, edit, proofread, sign, OCR, redact, compress, or encrypt is processed exclusively on your Mac, iPad, or iPhone using native Apple frameworks (PDFKit, CoreGraphics, Vision, and Apple's on-device spell/grammar engine). We do not operate servers that receive, store, or inspect your files.</p>
+
+    <h2>2. Data Not Collected (App Store Privacy Label)</h2>
+    <p>In accordance with Apple's App Store Privacy Nutrition Label standard, Wovepage's classification is <strong>Data Not Collected</strong>. Specifically, Wovepage does not collect, log, sell, or share:</p>
+    <ul>
+      <li>Your PDF files, text edits, signatures, form inputs, proofreading results, or OCR output</li>
+      <li>Name, email address, phone number, or contact lists</li>
+      <li>Usage analytics, behavioral tracking, crash telemetry, or diagnostics</li>
+      <li>Advertising identifiers (IDFA), cookies, or cross-app tracking data</li>
+      <li>Precise or coarse location data</li>
+    </ul>
+
+    <h2>3. Local On-Device Storage</h2>
+    <p>Wovepage stores only your saved signatures, 7-day free trial start timestamp, and workspace preferences inside your device's standard sandboxed <code>UserDefaults</code> container. This information never leaves your device and is removed when you uninstall the app.</p>
+
+    <h2>4. Camera Permission (iOS &amp; iPadOS Document Scanner)</h2>
+    <p>On iPhone and iPad, Wovepage requests camera access solely when you tap the Document Scanner button to capture physical paper documents as PDFs. Captured scans remain strictly on your device and are never uploaded.</p>
+
+    <h2>5. Payments &amp; Apple StoreKit 2</h2>
+    <p>The optional $4.99 one-time Permanent License and Family Sharing entitlements are processed directly by Apple through StoreKit 2. Wovepage never receives or stores your payment card details, billing address, or Apple ID credentials.</p>
+
+    <h2>6. GDPR, CCPA/CPRA &amp; Children's Privacy (COPPA)</h2>
+    <p>Because Wovepage collects zero personal data, there is no personal profile to access, export, sell, share, or delete under the EU General Data Protection Regulation (GDPR) or the California Consumer Privacy Act (CCPA/CPRA). Wovepage is rated <strong>4+</strong>, contains no ads or social feeds, and does not collect personal information from children under 13 (or 16 in the EEA).</p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>If we ever update this Privacy Policy, we will post the revised version here and inside the Wovepage app with an updated effective date.</p>
+
+    <h2>8. Contact</h2>
+    <p>If you have questions about this Privacy Policy, contact us at <a href="mailto:sheon@me.com">sheon@me.com</a>.</p>
+
+    <footer>
+      <span>&copy; 2026 Wovepage. All rights reserved.</span>
+      <span><a href="index.html">Home</a> · <a href="terms.html">Terms &amp; EULA</a> · <a href="support.html">Support</a></span>
+    </footer>
+  </main>
+</body>
+</html>
